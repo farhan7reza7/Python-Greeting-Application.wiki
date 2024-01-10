@@ -16,7 +16,7 @@ Discover a customized sidebar experience for the Python-Greeting-Application rep
 ## Quick Links
 
 - [Repository Overview](https://github.com/farhan7reza7/Python-Greeting-Application)
-- [Enhancement Ideas](https://github.com/farhan7reza7/Python-Greeting-Application/wiki/Contributing)
+- [Enhancement Ideas](https://github.com/farhan7reza7/Python-Greeting-Application/wiki/Contributing#enhancements)
 - [Project License](https://github.com/farhan7reza7/Python-Greeting-Application/blob/main/LICENSE)
 
 Navigate effortlessly through the Python-Greeting-Application project using this custom sidebar.
