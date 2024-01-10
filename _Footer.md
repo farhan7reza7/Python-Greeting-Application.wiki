@@ -5,7 +5,8 @@ Welcome to the custom footer page for the Python-Greeting-Application repository
 ## Repository Links
 
 - [GitHub Repository](https://github.com/farhan7reza7/Python-Greeting-Application)
-- [Contributing Guidelines](https://github.com/farhan7reza7/Python-Greeting-Application/blob/main/CONTRIBUTING.md)
+- [Project Documentation](https://github.com/farhan7reza7/Python-Greeting-Application/blob/main/README.md)
+- [Contributing Guidelines](https://github.com/farhan7reza7/Python-Greeting-Application/wiki/Contributing)
 - [License Details](https://github.com/farhan7reza7/Python-Greeting-Application/blob/main/LICENSE)
 
 ## Additional Resources
