@@ -16,21 +16,19 @@ If you're interested in making code changes, follow these steps:
 1. Fork the repository: [Python-Greeting-Application](https://github.com/farhan7reza7/Python-Greeting-Application)
 
 2. Create a new branch for your changes:
-bash```
-  git checkout -b feature/your-feature
-`
-``
+```bash
+git checkout -b feature/your-feature
+```
 
 3. Make your code changes and commit them with clear messages:
-bash```
-  git commit -m "Add your commit message here"
+```bash
+git commit -m "Add your commit message here"
 ```
 
 4. Push your changes to your forked repository:
-bash
-```
-  git push origin feature/your-feature
 
+```bash
+git push origin feature/your-feature
 ```
 
 5. Create a pull request on the GitHub Pull Requests page with a clear title and description of your changes.
