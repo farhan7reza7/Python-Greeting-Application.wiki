@@ -1,4 +1,4 @@
-# Documentation`:`#### This repository invites you to:
+#### This repository invites you to:
 
 - Explore JSON data handling with practical Python examples.
 - Build a user-friendly greeting application that personalizes responses.
